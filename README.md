@@ -1,61 +1,29 @@
-# Natural Language Processing (NLP) Projects & Tutorials
+# NLP
 
-Welcome to my NLP repository! This is a growing collection of practical AI projects, tutorials, and resources designed to help AI enthusiasts learn, build, and implement real-world applications to enhance their productivity.
+Study material and implementations for transformer language models.
 
-## 🎓 Learning Resources
+## Contents
 
-### LLM Tutorial Repository
-Want to understand Large Language Models from the ground up? Check out my comprehensive [LLM Tutorial Repository](https://github.com/AbdulRehman0004/NLP/tree/main/Build_your_GPT) where you'll learn:
-- Key concepts and fundamentals of LLMs
-- Practical implementation guidance
-- Evaluation methods 
+### [Build Your GPT](Build_your_GPT)
 
-## 🤖 Featured Projects
+An educational implementation of the components of a GPT-style model in PyTorch, written while studying Sebastian Raschka's *Build a Large Language Model (From Scratch)*.
 
-### Coach AI (Built with Flowise AI)
-I recently developed a personal AI coach using Flowise AI, a low-code LLM library. This project demonstrates how to:
-- Create personalized AI assistants
-- Implement productivity-enhancing features
-- Build applications with minimal coding
-- Deploy practical AI solutions
+| File | Topic |
+|---|---|
+| `understand_tokenization.ipynb` | Regex, NLTK and `tiktoken` tokenization; building a text dataset |
+| `understand_Self_Attention.ipynb` | Dot-product, causal and multi-head self-attention |
+| `understand_make_GPT.ipynb` | Transformer block and GPT module assembly |
+| `Train_GPT.ipynb` | A small training loop |
+| `src/` | `multiattention.py`, `transformerblock.py`, `gpt.py` |
 
-Coming soon: Full tutorial and public release! Stay tuned to build your own AI coach.
+## Status and known limitations
 
-## 🚀 Upcoming Projects
+This is learning material, not a trained model.
 
-### AI Agents for Daily Tasks
-I'm working on several LLM-powered agents to help with everyday tasks:
-- File organization systems for your PC/laptop
-- Code organization and redundancy removal
-- Personal productivity assistants
-- And more!
+- `src/transformerblock.py` does not pass the attention mask to the attention layer, so the assembled model is not yet causally masked during training. This needs to be fixed before the training results mean anything.
+- The training notebook runs one short CPU epoch on a very small text file. No trained weights, generated samples or perplexity figures are provided.
+- There is no requirements file yet. The notebooks use `torch`, `tiktoken`, `nltk`, `numpy`, `pandas`, `matplotlib`, `seaborn`, `tqdm` and `pyyaml`.
 
-## 🤝 Let's Connect!
+## Reference
 
-Interested in:
-- Collaborating on projects?
-- Sharing ideas?
-- Learning together?
-- Building something amazing?
-
-I'd love to connect! Feel free to:
-- Open an issue
-- Submit a pull request
-- Reach out through abdulrehmansarwar04@outlook.com
-
-## 📅 Updates
-
-This repository is actively maintained and regularly updated with new projects, tutorials, and resources. Star and watch this repo to stay updated!
-
-## 🌟 Getting Started
-
-1. Browse the repositories
-2. Check out the tutorials
-3. Try the projects
-4. Share your feedback
-5. Build something awesome!
-
-Together, let's explore the fascinating world of NLP and create practical AI solutions that make a difference!
-
----
-*Note: This is a living repository - check back regularly for new content and updates!*
+Sebastian Raschka, *Build a Large Language Model (From Scratch)*, Manning, 2024.
