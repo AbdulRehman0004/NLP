@@ -22,7 +22,7 @@ This is learning material, not a trained model.
 
 - `src/transformerblock.py` does not pass the attention mask to the attention layer, so the assembled model is not yet causally masked during training. This needs to be fixed before the training results mean anything.
 - The training notebook runs one short CPU epoch on a very small text file. No trained weights, generated samples or perplexity figures are provided.
-- There is no requirements file yet. The notebooks use `torch`, `tiktoken`, `nltk`, `matplotlib` and `pyyaml`.
+- There is no requirements file yet. The notebooks use `torch`, `tiktoken`, `nltk`, `numpy`, `pandas`, `matplotlib`, `seaborn`, `tqdm` and `pyyaml`.
 
 ## Reference
 
